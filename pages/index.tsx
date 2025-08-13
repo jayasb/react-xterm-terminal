@@ -7,6 +7,7 @@ import { Terminal as ReactTerminal, TerminalProvider } from '../src/components/T
 import { Button } from '../src/components/ui/button'
 import { Card, CardContent, CardHeader, CardTitle } from '../src/components/ui/card'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../src/components/ui/select'
+import { TerminalError } from '../src/types/terminal'
 
 // Mock data for demo
 const mockPods = [
@@ -59,7 +60,7 @@ export default function TerminalDemo() {
   }, [selectedNamespace])
 
   // Error handler
-  const handleTerminalError = useCallback((error: Error) => {
+  const handleTerminalError = useCallback((error: TerminalError) => {
     setTerminalError(error.message)
     setConnectionState(prev => ({
       ...prev,
@@ -139,7 +140,7 @@ export default function TerminalDemo() {
                 <label className="text-sm font-medium">Pod</label>
                 <Select
                   value={selectedPod}
-                  onValueChange={(value) => {
+                  onValueChange={(value: string) => {
                     setSelectedPod(value)
                     const pod = availablePods.find(p => p.name === value)
                     if (pod && pod.containers.length > 0) {
@@ -228,7 +229,6 @@ export default function TerminalDemo() {
                         background: '#1e1e1e',
                         foreground: '#d4d4d4',
                         cursor: '#ffffff',
-                        selection: '#264f78',
                         black: '#000000',
                         red: '#cd3131',
                         green: '#0dbc79',
