@@ -1,6 +1,6 @@
 {
   "name": "react-xterm-terminal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A flexible, feature-rich terminal component for React applications with WebSocket support, built on xterm.js",
   "type": "module",
   "main": "dist/index.js",
