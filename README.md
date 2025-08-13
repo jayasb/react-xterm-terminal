@@ -1,4 +1,4 @@
-# React Terminal Component
+# React XTerm Terminal
 
 A flexible, feature-rich terminal component for React applications with WebSocket support. Built on top of xterm.js with a modern UI and configurable toolbar.
 
@@ -16,11 +16,11 @@ A flexible, feature-rich terminal component for React applications with WebSocke
 ## Installation
 
 ```bash
-npm install react-terminal-component
+npm install react-xterm-terminal
 # or
-yarn add react-terminal-component
+yarn add react-xterm-terminal
 # or
-pnpm add react-terminal-component
+pnpm add react-xterm-terminal
 ```
 
 ### Peer Dependencies
@@ -48,7 +48,7 @@ import '@xterm/xterm/css/xterm.css'
 ### Basic Terminal
 
 ```tsx
-import { Terminal, TerminalProvider } from 'react-terminal-component'
+import { Terminal, TerminalProvider } from 'react-xterm-terminal'
 import '@xterm/xterm/css/xterm.css'
 
 function App() {

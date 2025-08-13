@@ -1,7 +1,8 @@
 {
-  "name": "react-terminal-component",
+  "name": "react-xterm-terminal",
   "version": "1.0.0",
-  "description": "A flexible, feature-rich terminal component for React applications with WebSocket support",
+  "description": "A flexible, feature-rich terminal component for React applications with WebSocket support, built on xterm.js",
+  "type": "module",
   "main": "dist/index.js",
   "module": "dist/index.esm.js",
   "types": "dist/index.d.ts",
@@ -14,26 +15,29 @@
     "react",
     "terminal",
     "xterm",
+    "xtermjs",
     "websocket",
     "kubernetes",
     "docker",
     "ssh",
     "console",
-    "component"
+    "component",
+    "typescript",
+    "ui"
   ],
-  "author": "Your Name",
+  "author": "Claude AI Assistant",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/react-terminal-component.git"
+    "url": "https://github.com/yourusername/react-xterm-terminal.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/react-terminal-component/issues"
+    "url": "https://github.com/yourusername/react-xterm-terminal/issues"
   },
-  "homepage": "https://github.com/yourusername/react-terminal-component#readme",
+  "homepage": "https://github.com/yourusername/react-xterm-terminal#readme",
   "scripts": {
     "dev": "next dev",
-    "build": "rollup -c",
+    "build": "tsc -p tsconfig.build.json",
     "build:demo": "next build",
     "start": "next start",
     "lint": "eslint . --ext .ts,.tsx",
@@ -61,6 +65,10 @@
     "tailwind-merge": "^2.5.5"
   },
   "devDependencies": {
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-typescript": "^12.1.4",
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
@@ -74,6 +82,7 @@
     "postcss": "^8.5",
     "prettier": "^3.3.0",
     "rollup": "^4.0.0",
+    "rollup-plugin-peer-deps-external": "^2.2.4",
     "tailwindcss": "^3.4.17",
     "typescript": "^5"
   },
