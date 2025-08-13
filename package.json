@@ -25,16 +25,16 @@
     "typescript",
     "ui"
   ],
-  "author": "Claude AI Assistant",
+  "author": "jayasb",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/react-xterm-terminal.git"
+    "url": "https://github.com/jayasb/react-xterm-terminal.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/react-xterm-terminal/issues"
+    "url": "https://github.com/jayasb/react-xterm-terminal/issues"
   },
-  "homepage": "https://github.com/yourusername/react-xterm-terminal#readme",
+  "homepage": "https://github.com/jayasb/react-xterm-terminal#readme",
   "scripts": {
     "dev": "next dev",
     "build": "tsc -p tsconfig.build.json",

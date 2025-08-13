@@ -246,8 +246,8 @@ ws://localhost:8080/api/terminal?namespace=default&podName=my-pod&containerName=
 ### Running the Demo
 
 ```bash
-git clone https://github.com/yourusername/react-terminal-component.git
-cd react-terminal-component
+git clone https://github.com/jayasb/react-xterm-terminal.git
+cd react-xterm-terminal
 npm install
 npm run dev
 ```
@@ -268,7 +268,7 @@ npm test
 
 ## Contributing
 
-1. Fork the repository
+1. Fork the repository at [https://github.com/jayasb/react-xterm-terminal](https://github.com/jayasb/react-xterm-terminal)
 2. Create your feature branch (`git checkout -b feature/amazing-feature`)
 3. Commit your changes (`git commit -m 'Add some amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
